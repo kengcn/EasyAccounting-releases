@@ -1,4 +1,4 @@
-# Easy Accounting 0.2.2 内部テスト版
+# Easy Accounting 0.2.3 内部テスト版
 
 [English](RELEASE_NOTES.md) · [简体中文](RELEASE_NOTES.zh-CN.md) · 日本語
 
@@ -8,9 +8,20 @@
 
 | ファイル | SHA-256 |
 |---|---|
-| [`EasyAccounting-InternalTest-0.2.2-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.2-internal-test/EasyAccounting-InternalTest-0.2.2-30d.zip) | `d3689ab228cfb35392c3342e416da65b39cfa10440c5f1ddd28b0f2beb53a4ee` |
+| [`EasyAccounting-InternalTest-0.2.3-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.3-internal-test/EasyAccounting-InternalTest-0.2.3-30d.zip) | `5bcc5fb48682b072125b198c75bc798408fd404fcdf0c1b5bb63a00c3912e9fc` |
 
 Windows 10 または 11（64 ビット）が必要です。展開してインストーラーをダブルクリックします。管理者権限や登録は不要です。まだ電子署名がないため警告が出ることがあります。手順は [ダウンロードとインストール](README.ja.md#ダウンロードとインストール) をご覧ください。
+
+## 0.2.2 からの変更点
+
+- **給与・税理士報酬**：源泉徴収した税額を確認し、支給総額と未納の税額の両方を記録します。
+- **借入金の返済**：利息の金額を確認し、元金と分けて記録します。
+- **社会保険料**：最初の月の給与より先に引き落とされた場合は、給与を記録するまで待ちます。
+- **現金**：役員への返済、役員が入れた現金、高額な設備の購入、敷金・保証金の支払いも記録できます。
+- **お客様への返金**：売上から差し引きます。
+- **役員の立替の精算**：役員報酬として先に入力されることがなくなりました。
+
+**0.2.2 をお使いの方**：画面右上からアプリを終了し、新しいインストーラーをダブルクリックしてください。帳簿と設定はそのまま残ります。30 日は初めて開いた日から数え、更新しても最初には戻りません。すでに記録した内容は自動では変わりません。
 
 ## 30 日が過ぎたら
 

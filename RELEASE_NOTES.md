@@ -1,4 +1,4 @@
-# Easy Accounting 0.2.2 (internal test)
+# Easy Accounting 0.2.3 (internal test)
 
 English · [简体中文](RELEASE_NOTES.zh-CN.md) · [日本語](RELEASE_NOTES.ja.md)
 
@@ -10,9 +10,20 @@ Bookkeeping software for small companies in Japan. **This is an internal test ve
 
 | File | SHA-256 |
 |---|---|
-| [`EasyAccounting-InternalTest-0.2.2-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.2-internal-test/EasyAccounting-InternalTest-0.2.2-30d.zip) | `d3689ab228cfb35392c3342e416da65b39cfa10440c5f1ddd28b0f2beb53a4ee` |
+| [`EasyAccounting-InternalTest-0.2.3-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.3-internal-test/EasyAccounting-InternalTest-0.2.3-30d.zip) | `5bcc5fb48682b072125b198c75bc798408fd404fcdf0c1b5bb63a00c3912e9fc` |
 
 You need Windows 10 or 11 (64-bit). Extract the ZIP and double-click the installer. No administrator rights or sign-up needed. The installer is not digitally signed yet, so Windows may show a warning: see [Download and install](README.md#download-and-install).
+
+## What changed since 0.2.2
+
+- **Pay and tax accountant fees**: the app asks how much tax you withheld, so the full amount and the tax you still owe are both recorded.
+- **Loan repayments**: the app asks for the interest and records it separately from the principal.
+- **Social insurance**: a payment made before the first month's pay is entered now waits for that pay.
+- **Cash**: you can now record paying back a director, money a director puts in, expensive equipment and deposits.
+- **Refunds to customers** now reduce your sales.
+- **Paying back a director** who paid for something is no longer filled in as director's pay.
+
+**Already using 0.2.2?** Quit the app from the top right, then run the new installer. Your books and settings stay. The 30 days still count from the day you first opened the app; they do not start again. Records you already made are not changed.
 
 ## After 30 days
 

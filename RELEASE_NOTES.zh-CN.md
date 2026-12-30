@@ -1,4 +1,4 @@
-# Easy Accounting 0.2.2 内部测试版
+# Easy Accounting 0.2.3 内部测试版
 
 [English](RELEASE_NOTES.md) · 简体中文 · [日本語](RELEASE_NOTES.ja.md)
 
@@ -8,9 +8,20 @@
 
 | 文件 | SHA-256 |
 |---|---|
-| [`EasyAccounting-InternalTest-0.2.2-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.2-internal-test/EasyAccounting-InternalTest-0.2.2-30d.zip) | `d3689ab228cfb35392c3342e416da65b39cfa10440c5f1ddd28b0f2beb53a4ee` |
+| [`EasyAccounting-InternalTest-0.2.3-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.3-internal-test/EasyAccounting-InternalTest-0.2.3-30d.zip) | `5bcc5fb48682b072125b198c75bc798408fd404fcdf0c1b5bb63a00c3912e9fc` |
 
 需要 Windows 10 或 11（64 位）。解压后双击安装程序，不用管理员权限，不用注册。安装包还没有数字签名，Windows 可能会提示，做法见 [下载和安装](README.zh-CN.md#下载和安装)。
+
+## 比 0.2.2 改了什么
+
+- **工资、税理士报酬**：会问代扣了多少税，把全额和还没交的税都记上。
+- **还贷款**：会问利息是多少，和本金分开记。
+- **社会保险**：第一个月的工资还没记就先扣了社保的，会等工资记好再处理。
+- **现金**：用现金还钱给董事、董事放钱进来、买贵的设备、付押金，现在都能记。
+- **退给客人的货款**：会从销售里减掉。
+- **还董事垫付的钱**：不再先填成董事报酬。
+
+**已经装了 0.2.2 的**：先点右上角的「退出程序」，再双击新的安装程序，账本和设置都会留着。30 天仍从第一次打开那天算起，不会重新开始。以前记好的账不会自动改动。
 
 ## 到期以后
 
