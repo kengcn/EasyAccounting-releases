@@ -1,91 +1,47 @@
 # Easy Accounting
 
-[日本語](#日本語)
+English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-给在日本的小公司（10 人以下）用的记账软件。不用懂会计，在自己的电脑上就能记现金、导入银行和公司卡的明细、保存凭证，年末把资料整理好交给税理士。
+Bookkeeping software for small companies in Japan (up to 10 people). You do not need to know accounting. On your own computer you can record cash, import bank and company card statements, and keep receipts. At year-end you can prepare the files for your tax accountant.
 
-**现在是内部测试版**：从第一次打开那天起可以用 30 天，所有功能都能用。还在测试，请不要只靠它记真实的账。
+**This is an internal test version.** It works for 30 days from the day you first open it, with every feature. It is still being tested, so please do not rely on it alone for your real books.
 
-## 能做什么
+**The app itself is in Japanese and Simplified Chinese only.** There is no English interface yet.
 
-- **记现金**：填日期、金额、用途，借方贷方由程序处理。
-- **导入银行和公司卡的 CSV**：重复的自动跳过；每月都有的，下次会先帮你填好。
-- **凭证**：小票、发票的照片和 PDF 附在对应的账上。
-- **统计**：随时看收支、现金和存款余额，以及花在哪里。
-- **年末资料**：导出 Excel 和分录 CSV，交给税理士。
-- **备份**：自动备份到你选的地方，可以加密。
+## What it does
 
-界面有中文和日文，随时可以切换。程序不算税，也不代替申报。
+- **Cash records**: enter the date, amount and purpose. The app works out the debit and credit sides.
+- **Bank and company card CSV import**: duplicates are skipped, and items that come up every month are filled in for you next time.
+- **Receipts**: attach photos or PDFs of receipts and invoices to the matching record.
+- **Reports**: see income and spending, cash and bank balances, and where the money goes at any time.
+- **Year-end files**: export an Excel file and a journal CSV for your tax accountant.
+- **Backup**: automatic backups to a place you choose, with optional encryption.
 
-**账本只在你自己的电脑里**：程序在浏览器里打开，但它不是网站；不用注册登录，也不会自己往外发任何东西。
+The app does not calculate taxes or file returns.
 
-## 下载和安装
+**Your books stay on your own computer.** The app opens in your browser, but it is not a website. There is no sign-up or login, and the app never sends anything out by itself.
 
-需要 Windows 10 或 11（64 位）。不用另外装别的软件，也不用管理员权限。
+## Download and install
 
-1. 在 [Releases](https://github.com/kengcn/EasyAccounting-releases/releases) 下载 `EasyAccounting-InternalTest-<版本>-30d.zip`。
-2. 右键点 ZIP →「全部解压缩」，再双击里面的安装程序。
-3. 安装包还没有数字签名，Windows 可能提示「Windows 已保护你的电脑」。确认文件是从上面的链接下载的，再点「更多信息」→「仍要运行」。不放心就不要装。
-4. 点「安装」，装好后点「打开」。以后双击桌面上的 Easy Accounting。
+You need Windows 10 or 11 (64-bit). No other software or administrator rights are needed.
 
-发布页写着 ZIP 的 SHA-256。想核对的话，在 PowerShell 里运行 `Get-FileHash 文件名`。
+1. Download `EasyAccounting-InternalTest-<version>-30d.zip` from [Releases](https://github.com/kengcn/EasyAccounting-releases/releases).
+2. Right-click the ZIP, choose "Extract All", then double-click the installer inside.
+3. The installer is not digitally signed yet, so Windows may show "Windows protected your PC". Check that you downloaded the file from the link above, then choose "More info" and "Run anyway". If you are not sure, do not install it.
+4. Click **インストール / 安装** (Install), then **開く / 打开** (Open). From then on, use the Easy Accounting icon on your desktop.
 
-怎么用，见 [使用说明](GUIDE.md)，程序右上角也有「记账教程」。
+The release page lists the SHA-256 of the ZIP. To check your download, run `Get-FileHash <file name>` in PowerShell.
 
-## 30 天以后
+To learn how to use it, see the [user guide](GUIDE.md). The app also has a built-in tutorial at the top right, in Japanese and Chinese.
 
-不能再记新的账，但以前的账还能查看、导出和备份。装上我们发布的新版本，就能打开原来的账本；能不能继续记、怎么继续，会在新版的说明里写清楚。
+## After 30 days
 
-## 反馈
+You can no longer add new records, but you can still view, export and back up your existing books. A new version we release will open the same books. Its release notes will say whether and how you can keep adding records.
 
-请写信到 [support@teikencoffee.com](mailto:support@teikencoffee.com)，中文、日文都可以。写上版本号、做了什么、看到了什么；愿意的话附上工作日志（页面最上面的「下载工作日志」）。
+## Feedback
 
-**请不要写公司名、人名、金额**，也不要附上账本、凭证和有真实账目的截图。工作日志里没有这些内容，发之前可以先打开看看。
+Email [support@teikencoffee.com](mailto:support@teikencoffee.com) in English, Japanese or Chinese. Tell us the version, what you did and what you saw. If you like, attach the activity log (**動作ログを保存 / 下载工作日志** at the top of the page).
 
-本软件的源代码不公开。
+**Please leave out company names, personal names and amounts**, and do not attach your books, receipts or screenshots of real records. The activity log contains none of these, and you can open it and check before sending.
 
----
-
-## 日本語
-
-日本の小さな会社（10 人以下）のための会計ソフトです。会計の知識がなくても、自分のパソコンで現金の記録、銀行・会社カードの明細の取り込み、証憑の保存ができ、年度末には税理士に渡す資料をまとめられます。
-
-**現在は内部テスト版です**：初めて開いた日から 30 日間、すべての機能を使えます。テスト中のため、実際の帳簿はこれだけに頼らないでください。
-
-### できること
-
-- **現金の記録**：日付・金額・用途を入れると、借方・貸方はプログラムが処理します。
-- **銀行・会社カードの CSV の取り込み**：重複は自動で除きます。毎月ある取引は、次回から先に入力しておきます。
-- **証憑**：レシートや請求書の写真・PDF を、該当する記録に付けられます。
-- **集計**：収支、現金と預金の残高、使いみちをいつでも確認できます。
-- **年度末の資料**：Excel と仕訳の CSV を出力して、税理士に渡せます。
-- **バックアップ**：選んだ場所に自動で保存します。暗号化もできます。
-
-画面は日本語と中国語に対応し、いつでも切り替えられます。税額の計算や申告の代行はしません。
-
-**帳簿はこのパソコンの中だけに保存します**：ブラウザーで開きますが、ウェブサイトではありません。登録やログインは不要で、プログラムが自動で外部に送信することもありません。
-
-### ダウンロードとインストール
-
-Windows 10 または 11（64 ビット）が必要です。ほかのソフトや管理者権限は不要です。
-
-1. [Releases](https://github.com/kengcn/EasyAccounting-releases/releases) から `EasyAccounting-InternalTest-<バージョン>-30d.zip` をダウンロードします。
-2. ZIP を右クリックして「すべて展開」し、中のインストーラーをダブルクリックします。
-3. まだ電子署名がないため、「Windows によって PC が保護されました」と出ることがあります。上のリンクから入手したファイルであることを確認してから、「詳細情報」→「実行」を押してください。不安なときは実行しないでください。
-4. 「インストール」を押し、終わったら「開く」を押します。次からはデスクトップの Easy Accounting を使います。
-
-公開ページに ZIP の SHA-256 を載せています。PowerShell の `Get-FileHash ファイル名` で照合できます。
-
-使い方は [使い方ガイド](GUIDE.ja.md) と、画面右上の「記帳ガイド」をご覧ください。
-
-### 30 日が過ぎたら
-
-新しい記録はできませんが、それまでの帳簿の閲覧・出力・バックアップはできます。公開される新しい版を入れると、同じ帳簿を開けます。記録を続けられるかどうかと、その方法は、新しい版の説明でお知らせします。
-
-### ご意見・不具合の報告
-
-[support@teikencoffee.com](mailto:support@teikencoffee.com) までメールでお知らせください。日本語でも中国語でも構いません。バージョン、行った操作、表示された内容を書き、差し支えなければ動作ログ（画面の一番上の「動作ログを保存」）を添えてください。
-
-**会社名・人名・金額は書かないでください。** 帳簿・証憑・実際の取引が写った画面も添付しないでください。動作ログにこれらは入っていません。送る前に中を確認できます。
-
-ソースコードは公開していません。
+The source code is not public.
