@@ -6,7 +6,7 @@ Bookkeeping software for small companies in Japan (up to 10 people). You do not 
 
 **This is an internal test version.** It works for 30 days from the day you first open it, with every feature. It is still being tested, so please do not rely on it alone for your real books.
 
-**The app itself is in Japanese and Simplified Chinese only.** There is no English interface yet.
+**The app is in English, Japanese and Simplified Chinese.** You can switch at any time. Files for your tax accountant are always in Japanese.
 
 ## What it does
 
@@ -19,7 +19,7 @@ Bookkeeping software for small companies in Japan (up to 10 people). You do not 
 
 The app does not calculate taxes or file returns.
 
-**Your books stay on your own computer.** The app opens in your browser, but it is not a website. There is no sign-up or login, and the app never sends anything out by itself.
+**Your books stay on your own computer.** The app opens in your browser, but it is not a website. There is no sign-up or login, and your books and company details are never sent anywhere. When it starts, the app checks GitHub for a new version (at most once a day; you can turn this off).
 
 ## Download and install
 
@@ -28,11 +28,11 @@ You need Windows 10 or 11 (64-bit). No other software or administrator rights ar
 1. Download `EasyAccounting-InternalTest-<version>-30d.zip` from [Releases](https://github.com/kengcn/EasyAccounting-releases/releases).
 2. Right-click the ZIP, choose "Extract All", then double-click the installer inside.
 3. The installer is not digitally signed yet, so Windows may show "Windows protected your PC". Check that you downloaded the file from the link above, then choose "More info" and "Run anyway". If you are not sure, do not install it.
-4. Click **インストール / 安装** (Install), then **開く / 打开** (Open). From then on, use the Easy Accounting icon on your desktop.
+4. Click **Install**, then **Open**. From then on, use the Easy Accounting icon on your desktop.
 
 The release page lists the SHA-256 of the ZIP. To check your download, run `Get-FileHash <file name>` in PowerShell.
 
-To learn how to use it, see the [user guide](GUIDE.md). The app also has a built-in tutorial at the top right, in Japanese and Chinese.
+To learn how to use it, see the [user guide](GUIDE.md). The app also has a built-in **Guide** at the top right.
 
 ## After 30 days
 
@@ -40,7 +40,7 @@ You can no longer add new records, but you can still view, export and back up yo
 
 ## Feedback
 
-Email [support@teikencoffee.com](mailto:support@teikencoffee.com) in English, Japanese or Chinese. Tell us the version, what you did and what you saw. If you like, attach the activity log (**動作ログを保存 / 下载工作日志** at the top of the page).
+Email [support@teikencoffee.com](mailto:support@teikencoffee.com) in English, Japanese or Chinese. Tell us the version, what you did and what you saw. If you like, attach the activity log (**Download activity log** at the top of the page).
 
 **Please leave out company names, personal names and amounts**, and do not attach your books, receipts or screenshots of real records. The activity log contains none of these, and you can open it and check before sending.
 

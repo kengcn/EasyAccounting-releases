@@ -1,29 +1,28 @@
-# Easy Accounting 0.2.3 (internal test)
+# Easy Accounting 0.2.4 (internal test)
 
 English · [简体中文](RELEASE_NOTES.zh-CN.md) · [日本語](RELEASE_NOTES.ja.md)
 
 Bookkeeping software for small companies in Japan. **This is an internal test version. It works for 30 days from the day you first open it, with every feature.** It is still being tested, so please do not rely on it alone for your real books.
 
-**The app itself is in Japanese and Simplified Chinese only.** There is no English interface yet.
+**The app is now in English, Japanese and Simplified Chinese.** Files for your tax accountant are always in Japanese.
 
 ## Download
 
 | File | SHA-256 |
 |---|---|
-| [`EasyAccounting-InternalTest-0.2.3-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.3-internal-test/EasyAccounting-InternalTest-0.2.3-30d.zip) | `5bcc5fb48682b072125b198c75bc798408fd404fcdf0c1b5bb63a00c3912e9fc` |
+| [`EasyAccounting-InternalTest-0.2.4-30d.zip`](https://github.com/kengcn/EasyAccounting-releases/releases/download/v0.2.4-internal-test/EasyAccounting-InternalTest-0.2.4-30d.zip) | `3ad25aa8e488be3254b1ed3452796f1580f92299e8b0ed77795edad55ee35be7` |
 
 You need Windows 10 or 11 (64-bit). Extract the ZIP and double-click the installer. No administrator rights or sign-up needed. The installer is not digitally signed yet, so Windows may show a warning: see [Download and install](README.md#download-and-install).
 
-## What changed since 0.2.2
+## What changed since 0.2.3
 
-- **Pay and tax accountant fees**: the app asks how much tax you withheld, so the full amount and the tax you still owe are both recorded.
-- **Loan repayments**: the app asks for the interest and records it separately from the principal.
-- **Social insurance**: a payment made before the first month's pay is entered now waits for that pay.
-- **Cash**: you can now record paying back a director, money a director puts in, expensive equipment and deposits.
-- **Refunds to customers** now reduce your sales.
-- **Paying back a director** who paid for something is no longer filled in as director's pay.
+- **English interface**: screens, messages, the built-in guide and the installer are now in English as well as Japanese and Chinese. Files for your tax accountant are still in Japanese.
+- **Go back to the previous version**: if a new version causes trouble, you can return to the one before it from Settings. Your books, receipts and settings stay as they are.
+- **New version notice**: the app checks GitHub when it starts, at most once a day, and tells you if there is a new version. It does not download or install anything by itself, and never sends your books. You can turn this off.
+- **Outsourcing fees**: you can enter the tax you withheld, so the full fee and the tax you still owe are both recorded. If the app already remembers an outsourcing payment, it asks you once more.
+- **Summary page**: fixed an unrelated message shown in the totals by tax rate when the consumption tax setting was "not sure". No amounts were affected.
 
-**Already using 0.2.2?** Quit the app from the top right, then run the new installer. Your books and settings stay. The 30 days still count from the day you first opened the app; they do not start again. Records you already made are not changed.
+**Already using an earlier version?** Quit the app from the top right, then run the new installer. Your books and settings stay. The 30 days still count from the day you first opened the app; they do not start again. Records you already made are not changed.
 
 ## After 30 days
 
